@@ -87,6 +87,7 @@
 		1C9EA04BB9ED402D14A5280A /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
 		1E22F74BC6AD00DF4280A611 /* Hotd0g.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotd0g.swift; sourceTree = "<group>"; };
 		22685379EE3C1188ED09086D /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		265943D9DCF311A26ABBE42C /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
 		2A322D1426AB51228171DA31 /* SpringBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpringBoard.swift; sourceTree = "<group>"; };
 		2F54F89C6571B5D2F06F1111 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		2FFEC38598ABB84033F0C509 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
@@ -125,6 +126,7 @@
 		D88C1E3ABA103C55B79D2CFD /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		DE98B3D6F973884B75323BBF /* StatusBar.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = StatusBar.m; sourceTree = "<group>"; };
 		E5CE4760FCE12B3150EE74BE /* TemporaryExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemporaryExport.swift; sourceTree = "<group>"; };
+		E99CFD687D64CDE9A8833662 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
 		EDA542404A4473E908506A27 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		F1FAB3559AB916A55DA21977 /* CardFaceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardFaceApp.swift; sourceTree = "<group>"; };
 		FD64E5DA07FA84543F797548 /* Hotd0gShim.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Hotd0gShim.h; sourceTree = "<group>"; };
@@ -320,6 +322,7 @@
 			knownRegions = (
 				Base,
 				en,
+				ja,
 				"zh-Hans",
 				"zh-Hant",
 			);
@@ -427,6 +430,7 @@
 			isa = PBXVariantGroup;
 			children = (
 				2F54F89C6571B5D2F06F1111 /* en */,
+				E99CFD687D64CDE9A8833662 /* ja */,
 				D88C1E3ABA103C55B79D2CFD /* zh-Hans */,
 				2FFEC38598ABB84033F0C509 /* zh-Hant */,
 			);
@@ -437,6 +441,7 @@
 			isa = PBXVariantGroup;
 			children = (
 				EDA542404A4473E908506A27 /* en */,
+				265943D9DCF311A26ABBE42C /* ja */,
 				74DEF956E01DAC6728F07149 /* zh-Hans */,
 				4A9377ACC45F03603D45CD46 /* zh-Hant */,
 			);
