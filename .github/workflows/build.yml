@@ -2,11 +2,11 @@ name: Build IPA
 
 on:
   push:
-    branches: [main]
+    branches: [main, ci-build-ja]
     tags:
       - "v*"
   pull_request:
-    branches: [main]
+    branches: [main, ci-build-ja]
   workflow_dispatch:
     inputs:
       ref:
